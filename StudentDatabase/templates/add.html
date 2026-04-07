@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Student</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg,#74ebd5,#9face6);
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .card{
+      background:white;
+      padding:35px;
+      border-radius:15px;
+      width:340px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.3);
+      text-align:center;
+    }
+
+    h2{
+      margin-bottom:20px;
+      color:#333;
+    }
+
+    input{
+      width:90%;
+      padding:10px;
+      margin:10px 0;
+      border-radius:8px;
+      border:1px solid #ccc;
+      font-size:14px;
+    }
+
+    input:focus{
+      border-color:#6a7dfc;
+      outline:none;
+      box-shadow:0 0 5px rgba(106,125,252,0.5);
+    }
+
+    button{
+      margin-top:15px;
+      padding:12px;
+      width:95%;
+      border:none;
+      border-radius:8px;
+      background:#6a7dfc;
+      color:white;
+      font-size:16px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#4b5eea;
+      transform:translateY(-2px);
+    }
+
+    a{
+      display:inline-block;
+      margin-top:15px;
+      text-decoration:none;
+      color:#555;
+      font-size:14px;
+    }
+
+    a:hover{
+      color:#000;
+      text-decoration:underline;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h2>➕ Add Student</h2>
+
+    <form method="POST">
+      <input name="name" placeholder="Enter Name" required>
+      <input name="age" placeholder="Enter Age" required>
+      <input name="course" placeholder="Enter Course" required>
+
+      <button>Add Student</button>
+    </form>
+
+    <a href="/">⬅ Back Home</a>
+
+  </div>
+
+</body>
+</html>
